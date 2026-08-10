@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú Principal - TechNova Soluciones</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">TechNova Soluciones</div>
+    <nav class="menu">
+      <ul>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="inicio.html" class="">Inicio</a></li>
+        <li><a href="nosotros.html" class="">Nosotros</a></li>
+        <li><a href="galeria.html" class="">Galería</a></li>
+        <li><a href="productos.html" class="">Productos</a></li>
+        <li><a href="api-usuarios.html" class="">Usuarios (API)</a></li>
+        <li><a href="api-clima.html" class="">Clima (API)</a></li>
+        <li><a href="contacto.html" class="">Contacto</a></li>
+        <li><a href="index.html" onclick="localStorage.removeItem('usuarioActivo')">Salir</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Bienvenido a TechNova Soluciones</h1>
+      <p>Selecciona una opción del menú para continuar</p>
+    </div>
+    <div class="card-grid">
+      <a href="inicio.html" style="text-decoration:none;color:inherit">
+        <div class="card"><h3>Inicio</h3><p>Conoce nuestra empresa</p></div>
+      </a>
+      <a href="nosotros.html" style="text-decoration:none;color:inherit">
+        <div class="card"><h3>Nosotros</h3><p>Historia, misión y visión</p></div>
+      </a>
+      <a href="galeria.html" style="text-decoration:none;color:inherit">
+        <div class="card"><h3>Galería de Fotos</h3><p>Nuestro trabajo en imágenes</p></div>
+      </a>
+      <a href="productos.html" style="text-decoration:none;color:inherit">
+        <div class="card"><h3>Productos y Servicios</h3><p>Lo que ofrecemos</p></div>
+      </a>
+      <a href="api-usuarios.html" style="text-decoration:none;color:inherit">
+        <div class="card"><h3>Usuarios (API)</h3><p>Consumo de API pública</p></div>
+      </a>
+      <a href="api-clima.html" style="text-decoration:none;color:inherit">
+        <div class="card"><h3>Clima (API)</h3><p>Consumo de API pública</p></div>
+      </a>
+    </div>
+  </main>
+  <footer>&copy; 2026 TechNova Soluciones. Todos los derechos reservados.</footer>
+</body>
+</html>
